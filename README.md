@@ -42,7 +42,6 @@ I'm an **AI Engineer and Full-Stack Developer** working at the intersection of m
 <td valign="middle">
 <img src="https://skillicons.dev/icons?i=python,cpp,cs,pytorch,tensorflow,opencv,sklearn,numpy,pandas,jupyter&theme=dark" alt="AI / ML and Programming"/>
 <br/>
-<sub>Python · C++ · C# · PyTorch · TensorFlow · Keras · OpenCV · Scikit-learn · NumPy · Pandas · Jupyter</sub>
 </td>
 </tr>
 <tr>

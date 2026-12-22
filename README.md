@@ -40,14 +40,16 @@ I'm an **AI Engineer and Full-Stack Developer** working at the intersection of m
 <tr>
 <td width="150" valign="middle"><b>AI / ML</b></td>
 <td valign="middle">
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,cpp,cs&theme=dark" alt="AI / ML and Programming"/>
-<br/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn&theme=dark" alt="AI / ML"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" height="48" alt="Keras"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="48" alt="Jupyter"/>
+<img src="https://skillicons.dev/icons?i=cpp,cs&theme=dark" alt="C++ and C#"/>
 </td>
 </tr>
 <tr>
 <td width="150" valign="middle"><b>Web Development</b></td>
 <td valign="middle">
-<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,wordpress,bootstrap&theme=dark" alt="Web Development"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,wordpress,bootstrap,laravel,jquery&theme=dark" alt="Web Development"/>
 </td>
 </tr>
 <tr>
@@ -147,4 +149,3 @@ Open to conversations about AI projects, software development, research collabor
 <br>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:6D5DFB,100:101426&height=120&section=footer" width="100%" alt=""/>
-

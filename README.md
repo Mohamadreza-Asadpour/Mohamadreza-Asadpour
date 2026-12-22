@@ -42,7 +42,6 @@ I'm an **AI Engineer and Full-Stack Developer** working at the intersection of m
 <td valign="middle">
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn&theme=dark" alt="AI / ML"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" height="48" alt="Keras"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="48" alt="Jupyter"/>
 <img src="https://skillicons.dev/icons?i=cpp,cs&theme=dark" alt="C++ and C#"/>
 </td>
 </tr>

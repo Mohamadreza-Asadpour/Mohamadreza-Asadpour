@@ -40,7 +40,9 @@ I'm an **AI Engineer and Full-Stack Developer** working at the intersection of m
 <tr>
 <td width="150" valign="middle"><b>AI / ML</b></td>
 <td valign="middle">
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,numpy,pandas,jupyter,cpp,cs&theme=dark" alt="AI / ML and Programming"/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,cpp,cs&theme=dark" alt="AI / ML and Programming"/>
+<br/>
+<sub>NumPy · Pandas · Jupyter · Keras</sub>
 <br/>
 </td>
 </tr>

@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101426,50:6D5DFB,100:22D3EE&height=210&section=header&text=Mohamadreza%20Asadpour&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20%7C%20Full-Stack%20Developer&descSize=18&descAlignY=56" width="100%" alt="Mohammadreza Asadpour"/>
 
@@ -40,7 +40,9 @@ I'm an **AI Engineer and Full-Stack Developer** working at the intersection of m
 <tr>
 <td width="150" valign="middle"><b>AI / ML</b></td>
 <td valign="middle">
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,numpy,pandas,jupyter&theme=dark" alt="AI / ML"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,cs,pytorch,tensorflow,opencv,sklearn,numpy,pandas,jupyter&theme=dark" alt="AI / ML and Programming"/>
+<br/>
+<sub>Python · C++ · C# · PyTorch · TensorFlow · Keras · OpenCV · Scikit-learn · NumPy · Pandas · Jupyter</sub>
 </td>
 </tr>
 <tr>
@@ -125,7 +127,6 @@ I'm an **AI Engineer and Full-Stack Developer** working at the intersection of m
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamadreza-Asadpour&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101426,50:6D5DFB,100:22D3EE&height=3&section=header" width="100%"/>
 
 <br>
@@ -147,3 +148,4 @@ Open to conversations about AI projects, software development, research collabor
 <br>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:6D5DFB,100:101426&height=120&section=footer" width="100%" alt=""/>
+

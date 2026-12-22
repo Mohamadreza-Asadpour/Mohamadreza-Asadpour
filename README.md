@@ -1,149 +1,149 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101426,50:6D5DFB,100:22D3EE&height=210&section=header&text=Mohamadreza%20Asadpour&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20%7C%20Full-Stack%20Developer&descSize=18&descAlignY=56" width="100%" alt="Mohammadreza Asadpour"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1020&height=8" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=6D5DFB&center=true&vCenter=true&width=600&lines=Building+intelligent%2C+full-stack+systems;Machine+Learning+%7C+Computer+Vision+%7C+LLMs+%26+RAG;Turning+research+into+real+products" alt="Typing SVG" />
+<br/>
 
-<br>
+# MOHAMADREZA ASADPOUR
 
-<p>
-  <a href="https://github.com/Mohamadreza-Asadpour"><img src="https://img.shields.io/static/v1?label=GitHub&message=Mohamadreza-Asadpour&color=181717&style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/mohamadreza-asadpour-95417544b"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:mohamadasadpoor74@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://t.me/TheMohamadreza0"><img src="https://img.shields.io/badge/Telegram-Message-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-</p>
+### AI ENGINEER · FULL-STACK DEVELOPER · SOFTWARE ENGINEER
+
+**Building Intelligence. Engineering Reality.**
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-mmd--ai.com-7C8CFF?style=flat-square)](https://mmd-ai.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mohamadreza-asadpour-95417544b)
+[![GitHub](https://img.shields.io/badge/GITHUB-Follow-FFFFFF?style=flat-square&logo=github&logoColor=181717)](https://github.com/Mohamadreza-Asadpour)
+[![Email](https://img.shields.io/badge/EMAIL-Contact-EA4335?style=flat-square&logo=gmail)](mailto:mohamadasadpoor74@gmail.com)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C8CFF,100:22D3EE&height=2" width="65%"/>
+
+<br/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101426,50:6D5DFB,100:22D3EE&height=3&section=header" width="100%"/>
+## 01 / PROFILE
 
-<br>
+I'm an **AI Engineer and Full-Stack Developer** focused on building intelligent software systems that bridge artificial intelligence, systems programming, and modern application development.
 
-### 🧠 About
+My work combines machine learning, deep learning, computer vision, and backend engineering to transform technical ideas into practical, deployable solutions.
 
-I'm an **AI Engineer and Full-Stack Developer** working at the intersection of machine learning and practical software engineering — turning research ideas into systems people can actually use.
+I enjoy working across the entire development lifecycle — from designing algorithms and building AI models to engineering the infrastructure and interfaces that bring them to life.
 
-- 🔭 Currently building AI-powered tools that combine LLMs with real backend systems (RAG, agents, automation)
-- 🎯 Focused on Computer Vision and Deep Learning applications with real-world deployment in mind
-- 🛠️ Comfortable across the whole stack — from model training to the web app that ships it
-- 📫 Always open to collaborating on AI projects, research, or full-stack builds
+```text
+FOCUS       Artificial Intelligence & Software Engineering
+AI          Machine Learning · Deep Learning · Computer Vision
+SYSTEMS     C++ · Python · Performance-Oriented Development
+BACKEND     APIs · Databases · System Integration
+WEB         Full-Stack Development · Application Architecture
+MINDSET     Research · Engineering · Continuous Improvement
+```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101426,50:6D5DFB,100:22D3EE&height=3&section=header" width="100%"/>
+## 02 / ENGINEERING STACK
 
-<br>
-
-### ⚙️ Technical Skills
-
-**Core Technologies**
-
-<table width="100%">
-<tr>
-<td width="150" valign="middle"><b>AI / ML</b></td>
-<td valign="middle">
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,numpy,pandas,jupyter&theme=dark" alt="AI / ML"/>
-</td>
-</tr>
-<tr>
-<td width="150" valign="middle"><b>Web Development</b></td>
-<td valign="middle">
-<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,wordpress,bootstrap&theme=dark" alt="Web Development"/>
-</td>
-</tr>
-<tr>
-<td width="150" valign="middle"><b>Tools</b></td>
-<td valign="middle">
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,figma&theme=dark" alt="Tools"/>
-</td>
-</tr>
-</table>
-
-<br>
-
-**Areas of Expertise**
+### Artificial Intelligence & Machine Learning
 
 <p>
-  <img src="https://img.shields.io/badge/Neural%20Networks-101426?style=flat-square&color=1C2540&labelColor=101426" alt="Neural Networks"/>
-  <img src="https://img.shields.io/badge/Deep%20Learning-101426?style=flat-square&color=1C2540&labelColor=101426" alt="Deep Learning"/>
-  <img src="https://img.shields.io/badge/Machine%20Learning-101426?style=flat-square&color=1C2540&labelColor=101426" alt="Machine Learning"/>
-  <img src="https://img.shields.io/badge/Computer%20Vision-101426?style=flat-square&color=1C2540&labelColor=101426" alt="Computer Vision"/>
-  <img src="https://img.shields.io/badge/Image%20Processing-101426?style=flat-square&color=1C2540&labelColor=101426" alt="Image Processing"/>
-  <img src="https://img.shields.io/badge/Data%20Science-101426?style=flat-square&color=1C2540&labelColor=101426" alt="Data Science"/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,numpy,pandas&theme=dark" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101426,50:6D5DFB,100:22D3EE&height=3&section=header" width="100%"/>
+`Machine Learning` · `Deep Learning` · `Neural Networks` · `Computer Vision` · `Image Processing` · `Model Evaluation` · `AI Applications`
 
-<br>
-
-### 🏆 Recognition
-
-<table width="100%">
-<tr>
-<td width="50">🥈</td>
-<td>
-<b>Silver Medal</b> — International Exhibition of Inventions Geneva 2026<br/>
-<sub>IFIA – International Federation of Inventors' Associations</sub>
-</td>
-</tr>
-<tr>
-<td width="50">🌐</td>
-<td><b>Member</b> — International Federation of Inventors' Associations (IFIA)</td>
-</tr>
-<tr>
-<td width="50">🎓</td>
-<td><b>CS50x: Introduction to Computer Science</b><br/><sub>Harvard University</sub></td>
-</tr>
-<tr>
-<td width="50">📜</td>
-<td><b>AI Fundamentals: Foundations for Understanding AI</b><br/><sub>IBM</sub></td>
-</tr>
-<tr>
-<td width="50">🤖</td>
-<td><b>AI Agents Fundamentals</b><br/><sub>Hugging Face</sub></td>
-</tr>
-<tr>
-<td width="50">🐍</td>
-<td><b>Python Libraries for Machine Learning and Deep Learning</b><br/><sub>FaraDars – فرادرس</sub></td>
-</tr>
-<tr>
-<td width="50">🧩</td>
-<td><b>Python for Artificial Intelligence</b><br/><sub>Aiolearn</sub></td>
-</tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101426,50:6D5DFB,100:22D3EE&height=3&section=header" width="100%"/>
-
-<br>
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mohamadreza-Asadpour&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mohamadreza-Asadpour&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamadreza-Asadpour&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101426,50:6D5DFB,100:22D3EE&height=3&section=header" width="100%"/>
-
-<br>
-
-### 📬 Contact
-
-Open to conversations about AI projects, software development, research collaboration, and professional opportunities.
+### Systems & Programming
 
 <p>
-  <a href="mailto:mohamadasadpoor74@gmail.com"><img src="https://img.shields.io/badge/Email-mohamadasadpoor74%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a><br/>
-  <a href="https://www.linkedin.com/in/mohamadreza-asadpour-95417544b"><img src="https://img.shields.io/badge/LinkedIn-mohamadreza--asadpour-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a><br/>
-  <a href="https://t.me/TheMohamadreza0"><img src="https://img.shields.io/badge/Telegram-%40TheMohamadreza0-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/></a>
+<img src="https://skillicons.dev/icons?i=cpp,python&theme=dark" />
 </p>
+
+`C++` · `Python` · `Algorithms` · `Data Structures` · `Performance-Oriented Programming`
+
+### Full-Stack Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,bootstrap,wordpress&theme=dark" />
+</p>
+
+`Frontend Engineering` · `Backend Development` · `REST APIs` · `Database Design` · `Web Applications`
+
+### Developer Tools & Environment
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,figma,docker&theme=dark" />
+</p>
+
+`Git` · `GitHub` · `Linux` · `VS Code` · `Docker` · `Development Workflows`
+
+### Current Technical Interests
+
+<p>
+<img src="https://img.shields.io/badge/LLMs-111827?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG-111827?style=flat-square&logo=databricks&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI_Agents-111827?style=flat-square"/>
+<img src="https://img.shields.io/badge/Deep_Learning-111827?style=flat-square"/>
+<img src="https://img.shields.io/badge/Computer_Vision-111827?style=flat-square"/>
+<img src="https://img.shields.io/badge/Systems_Engineering-111827?style=flat-square"/>
+</p>
+
+## 03 / WHAT I BUILD
+
+| Domain | Engineering Focus |
+|:--|:--|
+| AI Engineering | Intelligent applications and ML-powered systems |
+| Computer Vision | Object detection, image analysis and visual intelligence |
+| LLM Engineering | Retrieval-Augmented Generation, AI agents and automation |
+| Systems Programming | C++, algorithms and performance-oriented applications |
+| Backend Engineering | APIs, databases and scalable application architecture |
+| Full-Stack Development | End-to-end web applications and interactive interfaces |
+
+## 04 / RECOGNITION & CREDENTIALS
+
+| Achievement | Organization |
+|:--|:--|
+| 🥈 Silver Medal — International Exhibition of Inventions Geneva 2026 | IFIA |
+| 🌐 Member — International Federation of Inventors' Associations | IFIA |
+| 🎓 CS50x — Introduction to Computer Science | Harvard University |
+| 🤖 AI Fundamentals | IBM |
+| 🧠 AI Agents Fundamentals | Hugging Face |
+| 🐍 Python Libraries for Machine Learning and Deep Learning | FaraDars |
+| 🧩 Python for Artificial Intelligence | Aiolearn |
+
+## 05 / GITHUB ANALYTICS
 
 <div align="center">
-<sub>★ Thanks for stopping by — always building, always learning.</sub>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mohamadreza-Asadpour&show_icons=true&hide_border=true&bg_color=0B1020&title_color=7C8CFF&icon_color=22D3EE&text_color=C9D4F0&rank_icon=github" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=Mohamadreza-Asadpour&hide_border=true&background=0B1020&ring=7C8CFF&fire=22D3EE&currStreakLabel=7C8CFF&sideLabels=C9D4F0&dates=8995B3" />
+
+<br/><br/>
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamadreza-Asadpour&layout=compact&hide_border=true&bg_color=0B1020&title_color=7C8CFF&text_color=C9D4F0&langs_count=8" />
+
+<br/>
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mohamadreza-Asadpour&bg_color=0B1020&color=7C8CFF&line=22D3EE&point=FFFFFF&area=true&hide_border=true" />
+
 </div>
 
-<br>
+## 06 / LET'S CONNECT
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:6D5DFB,100:101426&height=120&section=footer" width="100%" alt=""/>
+Interested in collaborating on AI engineering, intelligent software systems, open-source projects, and challenging engineering problems.
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-7C8CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mmd-ai.com)
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamadreza-asadpour-95417544b)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mohamadreza-Asadpour)
+[![Telegram](https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/TheMohamadreza0)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,100:7C8CFF&height=2" width="65%"/>
+
+**THINK. BUILD. INNOVATE.**
+
+<sub>Engineered with curiosity. Driven by innovation.</sub>
+
+</div>

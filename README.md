@@ -132,16 +132,16 @@ I'm an **AI Engineer and Full-Stack Developer** working at the intersection of m
 
 ### 📬 Contact
 
-Open to conversations about AI projects, software development, research collaboration, and professional opportunities.
-
-<p>
-  <a href="mailto:mohamadasadpoor74@gmail.com"><img src="https://img.shields.io/badge/Email-mohamadasadpoor74%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a><br/>
-  <a href="https://www.linkedin.com/in/mohamadreza-asadpour-95417544b"><img src="https://img.shields.io/badge/LinkedIn-mohamadreza--asadpour-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a><br/>
-  <a href="https://t.me/TheMohamadreza0"><img src="https://img.shields.io/badge/Telegram-%40TheMohamadreza0-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/></a>
-</p>
+<p>   Open to conversations about AI engineering, software development, research collaborations, and exciting opportunities. </p>
 
 <div align="center">
-<sub>★ Thanks for stopping by — always building, always learning.</sub>
+
+<a href="mailto:mohamadasadpoor74@gmail.com">   <img src="https://img.shields.io/badge/Email-Contact-6D5DFB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/> </a> &nbsp; <a href="https://www.linkedin.com/in/mohamadreza-asadpour-95417544b">   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/> </a> &nbsp; <a href="https://t.me/TheMohamadreza0">   <img src="https://img.shields.io/badge/Telegram-Message-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/> </a>
+
+<br/><br/>
+
+<sub>✦ Always building, always learning, always moving forward.</sub>
+
 </div>
 
 <br>

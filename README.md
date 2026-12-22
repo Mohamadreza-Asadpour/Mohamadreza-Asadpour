@@ -53,7 +53,7 @@ I'm an **AI Engineer and Full-Stack Developer** working at the intersection of m
 <tr>
 <td width="150" valign="middle"><b>Tools</b></td>
 <td valign="middle">
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,figma&theme=dark" alt="Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,figma,docker,postman,pycharm,visualstudio,githubactions&theme=dark" alt="Tools"/>
 </td>
 </tr>
 </table>
